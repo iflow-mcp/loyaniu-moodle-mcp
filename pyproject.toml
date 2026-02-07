@@ -1,5 +1,5 @@
 [project]
-name = "moodle-mcp"
+name = "iflow-mcp_loyaniu-moodle-mcp"
 version = "0.1.0"
 description = "A Model Context Protocol (MCP) server implementation that provides capabilities to interact with Moodle LMS."
 readme = "README.md"
@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [project.scripts]
-moodle-mcp = "moodle_mcp.server:main"
+iflow-mcp_loyaniu-moodle-mcp = "moodle_mcp.server:main"
 
 [project.urls]
 Homepage = "https://github.com/loyaniu/moodle-mcp"
